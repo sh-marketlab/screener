@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-20",
+  "generated": "2026-12-04",
   "basis": "近四季（抓不到季報時用最近年度）",
   "tickers": {
     "V": {
@@ -12,14 +12,14 @@
         "稀釋比較用年度數字"
       ],
       "market": {
-        "price": 402.25,
-        "market_cap": 750518075392,
+        "price": 430.33,
+        "market_cap": 802909716480,
         "beta": 0.786,
-        "dividend_yield": 0.0067193294,
-        "change_52w": 0.28245354,
-        "forward_pe": 23.467947,
-        "inst_held": 0.89734,
-        "short_float": 0.0124,
+        "dividend_yield": 0.0064417818,
+        "change_52w": 0.32409048,
+        "forward_pe": 25.106182,
+        "inst_held": 0.89712,
+        "short_float": 0.0126,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -65,7 +65,7 @@
         "net_debt_incl_leases": 8872000000.0,
         "net_debt_to_fcf": 0.40223058439497666,
         "dividend_to_fcf": 0.23176315908781792,
-        "altman_z": 9.388573963622594
+        "altman_z": 9.928239617158276
       },
       "checks": [
         {
@@ -106,7 +106,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 9.388573963622594,
+          "value": 9.928239617158276,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -172,13 +172,13 @@
       "source": "Yahoo",
       "errors": [],
       "market": {
-        "price": 124.58,
-        "market_cap": 74710622208,
+        "price": 128.8,
+        "market_cap": 77241360384,
         "beta": 0.953,
-        "dividend_yield": 0.028996726,
-        "change_52w": 0.36155188,
-        "forward_pe": 19.427462,
-        "inst_held": 0.73850995,
+        "dividend_yield": 0.028095275,
+        "change_52w": 0.31199265,
+        "forward_pe": 20.07217,
+        "inst_held": 0.73890996,
         "short_float": null,
         "currency": "USD",
         "financial_currency": "CAD",
@@ -258,7 +258,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.36155188,
+          "value": 0.31199265,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -326,14 +326,14 @@
       "note": "SEC 算得出的近四季只到 2026-06-30，改用較新的 Yahoo 資料",
       "sec_latest_fact_end": "2026-06-30",
       "market": {
-        "price": 252.03,
-        "market_cap": 88615895040,
+        "price": 263.5,
+        "market_cap": 92648841216,
         "beta": 1.127,
-        "dividend_yield": 0.006344676,
-        "change_52w": -0.24015272,
-        "forward_pe": 18.825235,
-        "inst_held": 0.85056,
-        "short_float": 0.0334,
+        "dividend_yield": 0.006383549,
+        "change_52w": -0.291574,
+        "forward_pe": 19.662813,
+        "inst_held": 0.85102,
+        "short_float": 0.038,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -477,14 +477,14 @@
         "debt"
       ],
       "market": {
-        "price": 498.3,
-        "market_cap": 3700472676352,
+        "price": 467.11,
+        "market_cap": 3468849577984,
         "beta": 1.045,
-        "dividend_yield": 0.007313083,
-        "change_52w": 0.0624125,
-        "forward_pe": 20.58771,
-        "inst_held": 0.76916003,
-        "short_float": 0.0082,
+        "dividend_yield": 0.0077852854,
+        "change_52w": -0.008942664,
+        "forward_pe": 19.27991,
+        "inst_held": 0.76941,
+        "short_float": 0.009,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -530,7 +530,7 @@
         "net_debt_incl_leases": -7094000000.0,
         "net_debt_to_fcf": 0.0,
         "dividend_to_fcf": 0.45087312574011373,
-        "altman_z": 9.01320962360015
+        "altman_z": 8.56330169718915
       },
       "checks": [
         {
@@ -571,7 +571,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 9.01320962360015,
+          "value": 8.56330169718915,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -646,14 +646,14 @@
         "debt"
       ],
       "market": {
-        "price": 1135.81,
-        "market_cap": 175395684352,
+        "price": 1158.36,
+        "market_cap": 178877923328,
         "beta": 1.382,
-        "dividend_yield": 0.019158235,
-        "change_52w": 0.17802155,
-        "forward_pe": 17.487501,
-        "inst_held": 0.85333997,
-        "short_float": 0.0139999995,
+        "dividend_yield": 0.019184489,
+        "change_52w": 0.08556318,
+        "forward_pe": 17.83469,
+        "inst_held": 0.85327005,
+        "short_float": 0.0164,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -739,7 +739,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.17802155,
+          "value": 0.08556318,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -807,13 +807,13 @@
       "note": "SEC 算得出的近四季只到 2026-03-31，改用較新的 Yahoo 資料",
       "sec_latest_fact_end": "2026-03-31",
       "market": {
-        "price": 83.79,
-        "market_cap": 175733276672,
+        "price": 87.44,
+        "market_cap": 183388454912,
         "beta": 0.6,
-        "dividend_yield": 0.028733194,
-        "change_52w": 0.0056939125,
-        "forward_pe": 19.150818,
-        "inst_held": 0.87911004,
+        "dividend_yield": 0.02784955,
+        "change_52w": 0.04892671,
+        "forward_pe": 20.010895,
+        "inst_held": 0.87871003,
         "short_float": 0.0,
         "currency": "USD",
         "financial_currency": "USD",
@@ -893,7 +893,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.0056939125,
+          "value": 0.04892671,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -963,14 +963,14 @@
         "debt"
       ],
       "market": {
-        "price": 520.66,
-        "market_cap": 132006920192,
+        "price": 532.75,
+        "market_cap": 135072202752,
         "beta": 0.28,
         "dividend_yield": 0.0,
-        "change_52w": 0.2702453,
-        "forward_pe": 26.141275,
-        "inst_held": 0.98337,
-        "short_float": 0.0214,
+        "change_52w": 0.1804049,
+        "forward_pe": 26.748291,
+        "inst_held": 0.98404,
+        "short_float": 0.025899999,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -1015,7 +1015,7 @@
         "interest_coverage": 94.38157894736842,
         "net_debt_incl_leases": 175100000.0,
         "net_debt_to_fcf": 0.054679449145926366,
-        "altman_z": 8.469385382888614
+        "altman_z": 8.624866411217537
       },
       "checks": [
         {
@@ -1049,7 +1049,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 8.469385382888614,
+          "value": 8.624866411217537,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -1115,14 +1115,14 @@
       "source": "Yahoo",
       "errors": [],
       "market": {
-        "price": 1356.2,
-        "market_cap": 522703503360,
+        "price": 1368.22,
+        "market_cap": 527336243200,
         "beta": 1.333,
-        "dividend_yield": 0.005375304,
-        "change_52w": 0.4222356,
-        "forward_pe": 21.391407,
-        "inst_held": 0.19894,
-        "short_float": 0.003,
+        "dividend_yield": 0.0057188612,
+        "change_52w": 0.18140137,
+        "forward_pe": 21.373672,
+        "inst_held": 0.19955999,
+        "short_float": 0.004,
         "currency": "USD",
         "financial_currency": "EUR",
         "currency_mismatch": true
@@ -1264,14 +1264,14 @@
         "debt"
       ],
       "market": {
-        "price": 304.88,
-        "market_cap": 83652673536,
+        "price": 306.2,
+        "market_cap": 84014858240,
         "beta": 1.102,
         "dividend_yield": 0.0,
-        "change_52w": 0.012179732,
-        "forward_pe": 30.967155,
-        "inst_held": 0.91231,
-        "short_float": 0.0201,
+        "change_52w": -0.08953452,
+        "forward_pe": 31.10123,
+        "inst_held": 0.91162,
+        "short_float": 0.024500001,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -1316,7 +1316,7 @@
         "interest_coverage": 14.014214152523625,
         "net_debt_incl_leases": 1360497000.0,
         "net_debt_to_fcf": 0.7714159837971101,
-        "altman_z": 11.376814053601416
+        "altman_z": 11.417436520763442
       },
       "checks": [
         {
@@ -1350,7 +1350,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 11.376814053601416,
+          "value": 11.417436520763442,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -1420,14 +1420,14 @@
         "debt"
       ],
       "market": {
-        "price": 430.91,
-        "market_cap": 82578145280,
+        "price": 425.95,
+        "market_cap": 81627627520,
         "beta": 1.184,
         "dividend_yield": 0.0,
-        "change_52w": 0.12554455,
-        "forward_pe": 23.055424,
-        "inst_held": 0.93779,
-        "short_float": 0.033099998,
+        "change_52w": -0.07847071,
+        "forward_pe": 22.769394,
+        "inst_held": 0.93898004,
+        "short_float": 0.034,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -1474,7 +1474,7 @@
         "interest_coverage": 1.2856929967230977,
         "net_debt_incl_leases": 7234120000.0,
         "net_debt_to_fcf": 2.6327853125479947,
-        "altman_z": 3.6051687962601173
+        "altman_z": 3.5707606727402186
       },
       "checks": [
         {
@@ -1508,7 +1508,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 3.6051687962601173,
+          "value": 3.5707606727402186,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -1574,14 +1574,14 @@
       "source": "Yahoo",
       "errors": [],
       "market": {
-        "price": 352.09,
-        "market_cap": 1826105196544,
+        "price": 376.05,
+        "market_cap": 1950373117952,
         "beta": 1.233,
-        "dividend_yield": 0.07721582,
-        "change_52w": 0.30673873,
-        "forward_pe": 15.056046,
-        "inst_held": 0.15406,
-        "short_float": 0.0066000004,
+        "dividend_yield": 0.07555112,
+        "change_52w": 0.26518285,
+        "forward_pe": 16.060019,
+        "inst_held": 0.15419,
+        "short_float": 0.0069,
         "currency": "USD",
         "financial_currency": "TWD",
         "currency_mismatch": true
@@ -1730,14 +1730,14 @@
         "debt"
       ],
       "market": {
-        "price": 145.98,
-        "market_cap": 3524978802688,
+        "price": 150.57,
+        "market_cap": 3635813810176,
         "beta": 2.247,
-        "dividend_yield": 0.0034446209,
-        "change_52w": -0.16430467,
-        "forward_pe": 8.79118,
-        "inst_held": 0.71578,
-        "short_float": 0.0121,
+        "dividend_yield": 0.003427366,
+        "change_52w": -0.17264694,
+        "forward_pe": 9.067598,
+        "inst_held": 0.71607,
+        "short_float": 0.013200001,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -1782,7 +1782,7 @@
         "interest_coverage": 425.81681034482756,
         "net_debt_incl_leases": -24118000000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 27.68655443733477
+        "altman_z": 28.415029203928412
       },
       "checks": [
         {
@@ -1816,7 +1816,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 27.68655443733477,
+          "value": 28.415029203928412,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -1886,14 +1886,14 @@
         "debt"
       ],
       "market": {
-        "price": 153.68,
-        "market_cap": 370291572736,
+        "price": 181.77,
+        "market_cap": 437974401024,
         "beta": 1.61,
         "dividend_yield": 0.0,
-        "change_52w": 0.005939245,
-        "forward_pe": 60.53325,
-        "inst_held": 0.66595,
-        "short_float": 0.025999999,
+        "change_52w": 0.03327334,
+        "forward_pe": 71.42521,
+        "inst_held": 0.66675,
+        "short_float": 0.025,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -1938,7 +1938,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -10336264000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 109.73191441141776
+        "altman_z": 129.3702761762431
       },
       "checks": [
         {
@@ -1972,7 +1972,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 109.73191441141776,
+          "value": 129.3702761762431,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -2043,14 +2043,14 @@
         "debt"
       ],
       "market": {
-        "price": 756.28,
-        "market_cap": 200169979904,
+        "price": 841.39,
+        "market_cap": 222696652800,
         "beta": 1.058,
-        "dividend_yield": 0.0025899357,
-        "change_52w": 0.38383245,
-        "forward_pe": 29.200363,
-        "inst_held": 0.79815,
-        "short_float": 0.028299998,
+        "dividend_yield": 0.0024411678,
+        "change_52w": 0.30228412,
+        "forward_pe": 32.06827,
+        "inst_held": 0.79989,
+        "short_float": 0.0361,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -2095,7 +2095,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -13969000000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 2.301150356602695
+        "altman_z": 2.4845873390081676
       },
       "checks": [
         {
@@ -2122,7 +2122,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 2.301150356602695,
+          "value": 2.4845873390081676,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -2192,14 +2192,14 @@
         "debt"
       ],
       "market": {
-        "price": 50.99,
-        "market_cap": 34314852352,
+        "price": 60.13,
+        "market_cap": 40465817600,
         "beta": 3.176,
         "dividend_yield": 0.0,
-        "change_52w": 0.34422493,
-        "forward_pe": 712.34985,
-        "inst_held": 0.59598,
-        "short_float": 0.073,
+        "change_52w": 0.18614542,
+        "forward_pe": 840.0391,
+        "inst_held": 0.59498,
+        "short_float": 0.0723,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -2247,7 +2247,7 @@
         "interest_coverage": -33.863276365152146,
         "net_debt_incl_leases": -4487671000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 27.480179854323623
+        "altman_z": 32.297306750427055
       },
       "checks": [
         {
@@ -2288,7 +2288,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 27.480179854323623,
+          "value": 32.297306750427055,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -2366,14 +2366,14 @@
         "capex"
       ],
       "market": {
-        "price": 111.62,
-        "market_cap": 7610105344,
+        "price": 118.18,
+        "market_cap": 8057357312,
         "beta": 2.222,
         "dividend_yield": 0.0,
-        "change_52w": 3.462984,
-        "forward_pe": 1708.5566,
-        "inst_held": 1.17621,
-        "short_float": 0.18190001,
+        "change_52w": 2.6010363,
+        "forward_pe": 1808.9698,
+        "inst_held": 1.21657,
+        "short_float": 0.2082,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -2421,7 +2421,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -391937000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 18.374492342001435
+        "altman_z": 19.522312544574664
       },
       "checks": [
         {
@@ -2462,7 +2462,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 18.374492342001435,
+          "value": 19.522312544574664,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -2540,14 +2540,14 @@
         "debt"
       ],
       "market": {
-        "price": 22.71,
-        "market_cap": 10512047104,
+        "price": 34.64,
+        "market_cap": 16034228224,
         "beta": 3.409,
         "dividend_yield": 0.0,
-        "change_52w": -0.42731708,
-        "forward_pe": -15.9839525,
-        "inst_held": 0.41489,
-        "short_float": 0.1176,
+        "change_52w": -0.47425127,
+        "forward_pe": -24.38063,
+        "inst_held": 0.41451,
+        "short_float": 0.1145,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -2595,7 +2595,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -915256000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 1.6222784673112207
+        "altman_z": 2.7936744170558394
       },
       "checks": [
         {
@@ -2636,9 +2636,9 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 1.6222784673112207,
+          "value": 2.7936744170558394,
           "threshold": 1.8,
-          "result": "flag"
+          "result": "pass"
         }
       ],
       "verdict": "veto",
@@ -2704,14 +2704,14 @@
       "crosscheck": [],
       "yahoo_filled": [],
       "market": {
-        "price": 36.66,
-        "market_cap": 6535303680,
+        "price": 41.82,
+        "market_cap": 7455166464,
         "beta": 2.108,
         "dividend_yield": 0.0,
-        "change_52w": -0.3657375,
-        "forward_pe": 92.59914,
-        "inst_held": 0.78523004,
-        "short_float": 0.2183,
+        "change_52w": -0.34142393,
+        "forward_pe": 132.12434,
+        "inst_held": 0.79355,
+        "short_float": 0.2224,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -2757,7 +2757,7 @@
         "interest_coverage": -2.108433734939759,
         "net_debt_incl_leases": -384634000,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 3.3055057580040383
+        "altman_z": 3.6934215525382483
       },
       "checks": [
         {
@@ -2798,7 +2798,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 3.3055057580040383,
+          "value": 3.6934215525382483,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -2864,13 +2864,13 @@
       "source": "Yahoo",
       "errors": [],
       "market": {
-        "price": 27.96,
-        "market_cap": 7490322432,
+        "price": 56.15,
+        "market_cap": 15042260992,
         "beta": null,
         "dividend_yield": 0.0,
-        "change_52w": -0.4701888,
-        "forward_pe": -16.143559,
-        "inst_held": 0.76018995,
+        "change_52w": -0.27144748,
+        "forward_pe": -32.419918,
+        "inst_held": 0.76468,
         "short_float": null,
         "currency": "USD",
         "financial_currency": "USD",
@@ -2913,7 +2913,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -1904119000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 26.64046066832581
+        "altman_z": 54.09539968916924
       },
       "checks": [
         {
@@ -2954,7 +2954,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 26.64046066832581,
+          "value": 54.09539968916924,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -3038,14 +3038,14 @@
         "capex"
       ],
       "market": {
-        "price": 38.93,
-        "market_cap": 3776241920,
+        "price": 47.27,
+        "market_cap": 4585228800,
         "beta": 1.897,
         "dividend_yield": 0.0,
-        "change_52w": -0.18462163,
-        "forward_pe": -10.564193,
-        "inst_held": 0.78734,
-        "short_float": 0.2028,
+        "change_52w": -0.19319355,
+        "forward_pe": -12.827367,
+        "inst_held": 0.78819,
+        "short_float": 0.2054,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -3093,7 +3093,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -1492721000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 1.5786850274289284
+        "altman_z": 2.113055406932729
       },
       "checks": [
         {
@@ -3134,9 +3134,9 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 1.5786850274289284,
+          "value": 2.113055406932729,
           "threshold": 1.8,
-          "result": "flag"
+          "result": "pass"
         }
       ],
       "verdict": "veto",
@@ -3206,14 +3206,14 @@
         "cash_total"
       ],
       "market": {
-        "price": 20.84,
-        "market_cap": 4069835264,
+        "price": 22.72,
+        "market_cap": 4436979712,
         "beta": 1.313,
         "dividend_yield": 0.0,
-        "change_52w": -0.7522727,
-        "forward_pe": -18.337646,
-        "inst_held": 0.49311,
-        "short_float": 0.2188,
+        "change_52w": -0.7968652,
+        "forward_pe": -19.522926,
+        "inst_held": 0.49423,
+        "short_float": 0.2336,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -3248,7 +3248,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -2493203000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 20.830273706027697
+        "altman_z": 22.66543010613766
       },
       "checks": [
         {
@@ -3289,7 +3289,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 20.830273706027697,
+          "value": 22.66543010613766,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -3360,14 +3360,14 @@
         "debt"
       ],
       "market": {
-        "price": 3.81,
-        "market_cap": 1564162560,
+        "price": 3.91,
+        "market_cap": 1605321728,
         "beta": 2.429,
         "dividend_yield": 0.0,
-        "change_52w": -0.7909091,
-        "forward_pe": -5.6279354,
-        "inst_held": 0.65025,
-        "short_float": 0.2636,
+        "change_52w": -0.8319475,
+        "forward_pe": -6.632965,
+        "inst_held": 0.65086997,
+        "short_float": 0.2564,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -3415,7 +3415,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -925912000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 20.08589877726137
+        "altman_z": 20.62693286204612
       },
       "checks": [
         {
@@ -3456,7 +3456,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 20.08589877726137,
+          "value": 20.62693286204612,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -3534,14 +3534,14 @@
         "capex"
       ],
       "market": {
-        "price": 2.72,
-        "market_cap": 1695560576,
+        "price": 3.49,
+        "market_cap": 2175553792,
         "beta": 1.15,
         "dividend_yield": 0.0,
-        "change_52w": -0.26623374,
-        "forward_pe": -3.364796,
-        "inst_held": 0.66936994,
-        "short_float": 0.2376,
+        "change_52w": -0.30081302,
+        "forward_pe": -4.31733,
+        "inst_held": 0.68324,
+        "short_float": 0.24219999,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -3589,7 +3589,7 @@
         "interest_coverage": -541.5557986870897,
         "net_debt_incl_leases": -475153000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": -0.3765233721840007
+        "altman_z": 0.5351446544066931
       },
       "checks": [
         {
@@ -3630,7 +3630,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": -0.3765233721840007,
+          "value": 0.5351446544066931,
           "threshold": 1.8,
           "result": "flag"
         }
@@ -3700,14 +3700,14 @@
         "cash_total"
       ],
       "market": {
-        "price": 626.5,
-        "market_cap": 545791836160,
+        "price": 666.83,
+        "market_cap": 580926373888,
         "beta": 0.77,
-        "dividend_yield": 0.005409018,
-        "change_52w": 0.21878076,
-        "forward_pe": 27.04984,
-        "inst_held": 0.91533995,
-        "short_float": 0.0082,
+        "dividend_yield": 0.0051771076,
+        "change_52w": 0.23949397,
+        "forward_pe": 28.791134,
+        "inst_held": 0.91481,
+        "short_float": 0.0088,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -3753,7 +3753,7 @@
         "net_debt_incl_leases": 13474000000.0,
         "net_debt_to_fcf": 0.8732339598185354,
         "dividend_to_fcf": 0.19410239792611794,
-        "altman_z": 10.5094063829834
+        "altman_z": 10.919465373370297
       },
       "checks": [
         {
@@ -3794,7 +3794,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 10.5094063829834,
+          "value": 10.919465373370297,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -3864,14 +3864,14 @@
         "debt"
       ],
       "market": {
-        "price": 95.24,
-        "market_cap": 21841825792,
+        "price": 100.12,
+        "market_cap": 22960979968,
         "beta": 0.994,
-        "dividend_yield": 0.017752102,
-        "change_52w": -0.31034482,
-        "forward_pe": 16.34306,
-        "inst_held": 0.9926,
-        "short_float": 0.049099997,
+        "dividend_yield": 0.017220298,
+        "change_52w": -0.3033293,
+        "forward_pe": 17.242746,
+        "inst_held": 0.99555,
+        "short_float": 0.048800003,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -3917,7 +3917,7 @@
         "net_debt_incl_leases": 2318000000.0,
         "net_debt_to_fcf": 2.516829533116178,
         "dividend_to_fcf": 0.43973941368078173,
-        "altman_z": 3.1191225821397537
+        "altman_z": 3.21765413101723
       },
       "checks": [
         {
@@ -3958,14 +3958,14 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": -0.31034482,
+          "value": -0.3033293,
           "threshold": -0.3,
           "result": "veto"
         },
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 3.1191225821397537,
+          "value": 3.21765413101723,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -4033,14 +4033,14 @@
       "crosscheck": [],
       "yahoo_filled": [],
       "market": {
-        "price": 116.08,
-        "market_cap": 28223903744,
+        "price": 119.74,
+        "market_cap": 29113800704,
         "beta": 0.666,
-        "dividend_yield": 0.0044116396,
-        "change_52w": 0.21153247,
-        "forward_pe": 23.915482,
-        "inst_held": 1.0145301,
-        "short_float": 0.0233,
+        "dividend_yield": 0.004331528,
+        "change_52w": 0.16678011,
+        "forward_pe": 24.669535,
+        "inst_held": 1.01462,
+        "short_float": 0.020299999,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -4187,14 +4187,14 @@
       "note": "SEC 算得出的近四季只到 2026-03-31，改用較新的 Yahoo 資料",
       "sec_latest_fact_end": "2026-03-31",
       "market": {
-        "price": 68.68,
-        "market_cap": 10965084160,
+        "price": 70.79,
+        "market_cap": 11301955584,
         "beta": 1.01,
-        "dividend_yield": 0.015503874,
-        "change_52w": -0.32627118,
-        "forward_pe": 12.948669,
-        "inst_held": 0.99266,
-        "short_float": 0.0547,
+        "dividend_yield": 0.01510617,
+        "change_52w": -0.33101344,
+        "forward_pe": 13.346481,
+        "inst_held": 1.0095301,
+        "short_float": 0.0498,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -4240,7 +4240,7 @@
         "net_debt_incl_leases": 1565100000.0,
         "net_debt_to_fcf": 2.420507268790597,
         "dividend_to_fcf": 0.2656974945870708,
-        "altman_z": 4.098382593714877
+        "altman_z": 4.170435514861319
       },
       "checks": [
         {
@@ -4281,14 +4281,14 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": -0.32627118,
+          "value": -0.33101344,
           "threshold": -0.3,
           "result": "veto"
         },
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 4.098382593714877,
+          "value": 4.170435514861319,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -4359,14 +4359,14 @@
         "debt"
       ],
       "market": {
-        "price": 103.95,
-        "market_cap": 57688375296,
+        "price": 111.58,
+        "market_cap": 61922746368,
         "beta": 0.957,
-        "dividend_yield": 0.01097238,
-        "change_52w": 0.21531212,
-        "forward_pe": 21.88951,
-        "inst_held": 0.8757,
-        "short_float": 0.0242,
+        "dividend_yield": 0.010279131,
+        "change_52w": 0.2498616,
+        "forward_pe": 23.496216,
+        "inst_held": 0.87545997,
+        "short_float": 0.023,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -4549,13 +4549,13 @@
         "debt"
       ],
       "market": {
-        "price": 320.22,
-        "market_cap": 850379341824,
+        "price": 320.91,
+        "market_cap": 852211662848,
         "beta": 1.02,
-        "dividend_yield": 0.01897504,
-        "change_52w": 0.086232305,
-        "forward_pe": 12.521771,
-        "inst_held": 0.75511,
+        "dividend_yield": 0.018917257,
+        "change_52w": 0.028471947,
+        "forward_pe": 12.496315,
+        "inst_held": 0.75548,
         "short_float": 0.009,
         "currency": "USD",
         "financial_currency": "USD",
@@ -4582,14 +4582,14 @@
       "note": "SEC 算得出的近四季只到 2026-03-31，改用較新的 Yahoo 資料",
       "sec_latest_fact_end": "2026-03-31",
       "market": {
-        "price": 124.97,
-        "market_cap": 68049457152,
+        "price": 130.3,
+        "market_cap": 70951780352,
         "beta": 0.442,
-        "dividend_yield": 0.030039525,
-        "change_52w": 0.046319246,
-        "forward_pe": 18.116583,
-        "inst_held": 0.9428,
-        "short_float": 0.050300002,
+        "dividend_yield": 0.029165708,
+        "change_52w": 0.10377836,
+        "forward_pe": 18.87339,
+        "inst_held": 0.94095004,
+        "short_float": 0.0479,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -4668,7 +4668,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.046319246,
+          "value": 0.10377836,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -4736,14 +4736,14 @@
       "note": "SEC 算得出的近四季只到 2026-03-31，改用較新的 Yahoo 資料",
       "sec_latest_fact_end": "2026-03-31",
       "market": {
-        "price": 45.42,
-        "market_cap": 47005007872,
+        "price": 46.26,
+        "market_cap": 47874318336,
         "beta": 0.337,
-        "dividend_yield": 0.03607127,
-        "change_52w": 0.013433218,
-        "forward_pe": 15.013287,
-        "inst_held": 0.93919,
-        "short_float": 0.0385,
+        "dividend_yield": 0.035993062,
+        "change_52w": 0.050330162,
+        "forward_pe": 15.303894,
+        "inst_held": 0.93901,
+        "short_float": 0.0396,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -4822,7 +4822,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.013433218,
+          "value": 0.050330162,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -4903,14 +4903,14 @@
       ],
       "yahoo_filled": [],
       "market": {
-        "price": 174.02,
-        "market_cap": 66996113408,
+        "price": 171.25,
+        "market_cap": 65929687040,
         "beta": 1.002,
-        "dividend_yield": 0.027368069,
-        "change_52w": 0.13148046,
-        "forward_pe": 60.160618,
-        "inst_held": 1.00553,
-        "short_float": 0.0001,
+        "dividend_yield": 0.028494688,
+        "change_52w": 0.06359458,
+        "forward_pe": 59.202995,
+        "inst_held": 1.00218,
+        "short_float": 0.0,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -4977,7 +4977,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.13148046,
+          "value": 0.06359458,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -5048,14 +5048,14 @@
         "debt"
       ],
       "market": {
-        "price": 1018.05,
-        "market_cap": 100775059456,
+        "price": 1016.84,
+        "market_cap": 100655284224,
         "beta": 0.966,
-        "dividend_yield": 0.01945972,
-        "change_52w": 0.37684143,
-        "forward_pe": 49.193043,
-        "inst_held": 1.01247,
-        "short_float": 0.020499999,
+        "dividend_yield": 0.019967727,
+        "change_52w": 0.39119112,
+        "forward_pe": 49.134575,
+        "inst_held": 1.00902,
+        "short_float": 0.0186,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -5141,7 +5141,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.37684143,
+          "value": 0.39119112,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -5210,14 +5210,14 @@
       "note": "SEC 算得出的近四季只到 2026-06-30，改用較新的 Yahoo 資料",
       "sec_latest_fact_end": "2026-06-30",
       "market": {
-        "price": 66.13,
-        "market_cap": 82675884032,
+        "price": 73.83,
+        "market_cap": 92302450688,
         "beta": 0.627,
-        "dividend_yield": 0.030864196,
-        "change_52w": 0.14123237,
-        "forward_pe": 25.95491,
-        "inst_held": 0.91073,
-        "short_float": 0.026800001,
+        "dividend_yield": 0.028703833,
+        "change_52w": 0.13556397,
+        "forward_pe": 28.97726,
+        "inst_held": 0.91024,
+        "short_float": 0.0273,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -5263,7 +5263,7 @@
         "net_debt_incl_leases": 32178000000.0,
         "net_debt_to_ebitda": 4.617305208781747,
         "dividend_to_fcf": null,
-        "altman_z": 1.1406149236994962
+        "altman_z": 1.2580454932436753
       },
       "checks": [
         {
@@ -5304,14 +5304,14 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": 0.14123237,
+          "value": 0.13556397,
           "threshold": -0.3,
           "result": "pass"
         },
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 1.1406149236994962,
+          "value": 1.2580454932436753,
           "threshold": 1.8,
           "result": "veto"
         }
@@ -5377,14 +5377,14 @@
       "source": "Yahoo",
       "errors": [],
       "market": {
-        "price": 45.92,
-        "market_cap": 102350536704,
+        "price": 48.47,
+        "market_cap": 108034203648,
         "beta": 0.786,
-        "dividend_yield": 0.08251389,
-        "change_52w": -0.03147,
-        "forward_pe": 20.675713,
-        "inst_held": 0.52908003,
-        "short_float": 0.024500001,
+        "dividend_yield": 0.07924451,
+        "change_52w": 0.011840463,
+        "forward_pe": 21.837236,
+        "inst_held": 0.53049,
+        "short_float": 0.0235,
         "currency": "USD",
         "financial_currency": "CAD",
         "currency_mismatch": true
@@ -5408,10 +5408,10 @@
       "raw": {
         "ocf": 11024000000.0,
         "capex": 11470000000.0,
-        "revenue": 75250000000.0,
-        "op_income": 10600000000.0,
-        "net_income": 6021000000.0,
-        "interest_expense": 4748000000.0,
+        "revenue": 65194000000.0,
+        "op_income": 11528000000.0,
+        "net_income": 7491000000.0,
+        "interest_expense": 4992000000.0,
         "sbc": null,
         "dividends": 8773000000.0,
         "shares": 2198000000.0,
@@ -5423,12 +5423,12 @@
       },
       "metrics": {
         "fcf": -446000000.0,
-        "ebitda": 16385000000.0,
+        "ebitda": 17313000000.0,
         "share_growth": 0.01297497683039861,
         "sbc_to_revenue": null,
-        "interest_coverage": 2.232518955349621,
+        "interest_coverage": 2.309294871794872,
         "net_debt_incl_leases": 109385000000.0,
-        "net_debt_to_ebitda": 6.675923100396704,
+        "net_debt_to_ebitda": 6.318084676254838,
         "dividend_to_fcf": null
       },
       "checks": [
@@ -5442,14 +5442,14 @@
         {
           "id": "coverage",
           "label": "利息保障倍數",
-          "value": 2.232518955349621,
+          "value": 2.309294871794872,
           "threshold": 3,
           "result": "veto"
         },
         {
           "id": "leverage",
           "label": "含租賃淨負債 ÷ EBITDA（倍）",
-          "value": 6.675923100396704,
+          "value": 6.318084676254838,
           "threshold": 4.5,
           "result": "veto"
         },
@@ -5463,7 +5463,7 @@
         {
           "id": "yield_trap",
           "label": "高殖利率是否來自股價下跌（52 週漲跌）",
-          "value": -0.03147,
+          "value": 0.011840463,
           "threshold": -0.3,
           "result": "pass"
         }
@@ -5477,7 +5477,7 @@
       "score": {
         "triangle": {
           "roe": {
-            "value": 0.0891049547149707,
+            "value": 0.11085952761498846,
             "points": 0.5,
             "note": null
           },
@@ -5487,7 +5487,7 @@
             "note": null
           },
           "interest_coverage": {
-            "value": 2.232518955349621,
+            "value": 2.309294871794872,
             "points": 0.0,
             "note": null
           }
@@ -5533,14 +5533,14 @@
         "debt"
       ],
       "market": {
-        "price": 295.37,
-        "market_cap": 60315709440,
+        "price": 323.51,
+        "market_cap": 66062012416,
         "beta": 0.004,
-        "dividend_yield": 0.0077237007,
-        "change_52w": 0.4242686,
-        "forward_pe": 12.839081,
-        "inst_held": 0.93623,
-        "short_float": 0.0227,
+        "dividend_yield": 0.007022601,
+        "change_52w": 0.56849444,
+        "forward_pe": 14.062264,
+        "inst_held": 0.94443,
+        "short_float": 0.0225,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -5586,7 +5586,7 @@
         "net_debt_incl_leases": 24638000000.0,
         "net_debt_to_ebitda": 3.0732194087563927,
         "dividend_to_fcf": 0.12305254819118035,
-        "altman_z": 2.2574622274481326
+        "altman_z": 2.3509867570995633
       },
       "checks": [
         {
@@ -5627,7 +5627,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 2.2574622274481326,
+          "value": 2.3509867570995633,
           "threshold": 1.8,
           "result": "pass"
         }
@@ -5693,14 +5693,14 @@
       "source": "Yahoo",
       "errors": [],
       "market": {
-        "price": 203.23,
-        "market_cap": 234568925184,
+        "price": 202.2,
+        "market_cap": 233380102144,
         "beta": 0.702,
-        "dividend_yield": 0.011861834,
-        "change_52w": -0.09908521,
-        "forward_pe": 21.325356,
-        "inst_held": 0.07829,
-        "short_float": 0.0023,
+        "dividend_yield": 0.012169003,
+        "change_52w": -0.16307491,
+        "forward_pe": 21.217276,
+        "inst_held": 0.07864,
+        "short_float": 0.002,
         "currency": "USD",
         "financial_currency": "EUR",
         "currency_mismatch": true
@@ -5845,14 +5845,14 @@
       "source": "Yahoo",
       "errors": [],
       "market": {
-        "price": 177.17,
-        "market_cap": 189571891200,
+        "price": 179.63,
+        "market_cap": 192204111872,
         "beta": 3.939,
         "dividend_yield": 0.0,
-        "change_52w": 0.37900853,
-        "forward_pe": 57.39415,
-        "inst_held": 0.95759004,
-        "short_float": 0.1071,
+        "change_52w": 0.23724103,
+        "forward_pe": 58.04065,
+        "inst_held": 0.95767,
+        "short_float": 0.1145,
         "currency": "USD",
         "financial_currency": "USD",
         "currency_mismatch": false
@@ -5897,7 +5897,7 @@
         "interest_coverage": null,
         "net_debt_incl_leases": -3121000000.0,
         "net_debt_to_fcf": 0.0,
-        "altman_z": 50.790074689697114
+        "altman_z": 51.469065404744406
       },
       "checks": [
         {
@@ -5931,7 +5931,7 @@
         {
           "id": "altman",
           "label": "Altman Z（大量回購的公司可能誤判）",
-          "value": 50.790074689697114,
+          "value": 51.469065404744406,
           "threshold": 1.8,
           "result": "pass"
         }
